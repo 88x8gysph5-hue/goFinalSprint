@@ -15,6 +15,7 @@ import (
 type ErrorResponse struct {
 	Error string `json:"error"`
 }
+
 type AddTaskResponse struct {
 	ID string `json:"id"`
 }
